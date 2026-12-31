@@ -1,0 +1,55 @@
+{
+  "name": "@raky291/is-port-available",
+  "version": "0.1.0",
+  "description": "Check if a TCP port is available on localhost.",
+  "keywords": [
+    "port",
+    "available",
+    "localhost",
+    "tcp",
+    "network"
+  ],
+  "homepage": "https://github.com/raky291/is-port-available#readme",
+  "bugs": {
+    "url": "https://github.com/raky291/is-port-available/issues"
+  },
+  "license": "MIT",
+  "author": "Alejandro López Almeida",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raky291/is-port-available.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsdown",
+    "test": "vitest run",
+    "lint": "biome check .",
+    "typecheck": "tsc --noEmit",
+    "check": "biome check . && tsc --noEmit && vitest run && tsdown"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.30.1",
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^22.20.8",
+    "tsdown": "^0.23.13",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "default": "./dist/index.mjs"
+    },
+    "./package.json": "./package.json"
+  }
+}
